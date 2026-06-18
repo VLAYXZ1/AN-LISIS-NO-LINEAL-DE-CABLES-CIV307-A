@@ -1,0 +1,5 @@
+Las estructuras soportadas por cables son elementos fundamentales en la ingeniería civil moderna, destacándose por su alta eficiencia estructural al trabajar exclusivamente a tracción axial, sin desarrollar esfuerzos de flexión ni corte. 
+El presente proyecto se centra en el análisis estructural de un cable elástico anclado en dos apoyos y sometido a la acción de múltiples cargas puntuales asimétricamente dispuestas.
+A diferencia de las estructuras reticulares convencionales, los cables experimentan grandes desplazamientos al ser sometidos a cargas externas, lo que significa que su forma geométrica se altera significativamente para alcanzar el equilibrio. 
+Debido a este comportamiento funicular, las ecuaciones de equilibrio estático deben plantearse sobre la geometría final deformada, la cual es inicialmente desconocida.
+Determinar la magnitud de la componente de tensión horizontal (H) y la configuración geométrica final de equilibrio de un cable elástico extensible sometido a múltiples cargas puntuales.
